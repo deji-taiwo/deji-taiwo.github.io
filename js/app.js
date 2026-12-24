@@ -22,11 +22,11 @@
   })();
   (function () {
     var phrases = [
-      "from discovery to delivery",
-      "mobile and web products",
-      "roadmaps people can ship",
-      "UX that earns trust",
-      "decisions backed by evidence"
+      "user research & journey mapping",
+      "PRDs, roadmaps & prioritization",
+      "backlog ownership & acceptance criteria",
+      "UX/UI & prototyping",
+      "React & TypeScript build fluency"
     ];
     var el = document.getElementById("rotator");
     if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
