@@ -1,10 +1,10 @@
-# Ayodeji Taiwo — Portfolio
+# Deji Taiwo — Portfolio
 
 Product Owner & Product Manager | Design-Led, based in Dallas, TX.
 Flagship case studies with live demos and matching GitHub repos:
 CloudLens, OpsBoard, CarePath, OfferPath, and StyleLoop.
 
-Live site: https://taiwoayodeji.github.io/
+Live site: https://deji-taiwo.github.io/
 
 ## Run locally
 
