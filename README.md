@@ -1,6 +1,6 @@
 # Deji Taiwo — Portfolio
 
-Product Owner & Product Manager | Design-Led, based in Dallas, TX.
+Product Designer & Design-Led Product Manager, based in Dallas, TX.
 Flagship case studies with live demos and matching GitHub repos:
 CloudLens, OpsBoard, CarePath, OfferPath, and StyleLoop.
 
