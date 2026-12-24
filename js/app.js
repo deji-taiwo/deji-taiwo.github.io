@@ -1,0 +1,49 @@
+(function () {
+    var btn = document.getElementById("menuBtn");
+    var panel = document.getElementById("mobileNav");
+    if (!btn || !panel) return;
+    function setOpen(open) {
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      if (open) { panel.hidden = false; requestAnimationFrame(function(){ panel.classList.add("open"); }); }
+      else { panel.classList.remove("open"); panel.hidden = true; }
+    }
+    btn.addEventListener("click", function () {
+      setOpen(btn.getAttribute("aria-expanded") !== "true");
+    });
+    panel.addEventListener("click", function (e) {
+      if (e.target.closest("a")) setOpen(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && btn.getAttribute("aria-expanded") === "true") {
+        setOpen(false); btn.focus();
+      }
+    });
+  })();
+  (function () {
+    var phrases = [
+      "from discovery to delivery",
+      "mobile and web products",
+      "roadmaps people can ship",
+      "UX that earns trust",
+      "decisions backed by evidence"
+    ];
+    var el = document.getElementById("rotator");
+    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var pi = 0, ci = phrases[0].length, deleting = false;
+    function tick() {
+      var word = phrases[pi];
+      if (!deleting) {
+        ci++;
+        el.textContent = word.slice(0, ci);
+        if (ci >= word.length) { deleting = true; setTimeout(tick, 2200); return; }
+        setTimeout(tick, 55);
+      } else {
+        ci--;
+        el.textContent = word.slice(0, ci);
+        if (ci <= 0) { deleting = false; pi = (pi + 1) % phrases.length; setTimeout(tick, 350); return; }
+        setTimeout(tick, 28);
+      }
+    }
+    setTimeout(function () { deleting = true; tick(); }, 2400);
+  })();
