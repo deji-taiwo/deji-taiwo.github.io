@@ -305,7 +305,7 @@
   .early .early-links{display:flex;flex-wrap:wrap;gap:14px}
   .early .early-links a{font-weight:500;font-size:.9rem;color:var(--accent-text);text-decoration:none}
   .early .early-links a:hover{text-decoration:underline}
-  .early .evolved{font-size:.85rem;color:var(--muted)}
+  .early .evolved,.early .tag{font-size:.85rem;color:var(--muted)}
   @media(max-width:980px){.earlier{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:560px){.earlier{grid-template-columns:1fr}}
 
