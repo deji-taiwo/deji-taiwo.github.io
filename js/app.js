@@ -47,3 +47,22 @@
     }
     setTimeout(function () { deleting = true; tick(); }, 2400);
   })();
+  (function () {
+    var root = document.documentElement;
+    function current() {
+      return root.dataset.theme || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    }
+    function render() {
+      var next = current() === "dark" ? "Light" : "Dark";
+      document.querySelectorAll("[data-theme-label]").forEach(function (el) { el.textContent = next; });
+    }
+    document.querySelectorAll("[data-theme-toggle]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var next = current() === "dark" ? "light" : "dark";
+        root.dataset.theme = next;
+        try { localStorage.setItem("theme", next); } catch (e) {}
+        render();
+      });
+    });
+    render();
+  })();
