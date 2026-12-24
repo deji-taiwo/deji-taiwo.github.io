@@ -62,7 +62,7 @@
     -webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);
     border-bottom:1px solid var(--line-soft)}
   .nav{display:flex;align-items:center;gap:32px;height:52px}
-  .brand{font-size:1.05rem;font-weight:600;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+  .brand{display:inline-flex;align-items:center;gap:9px;font-size:1.05rem;font-weight:600;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
   .brand span{color:var(--accent)}
   .nav nav{display:flex;gap:30px;margin-left:auto}
   .nav nav a{text-decoration:none;color:var(--ink);font-size:.85rem;opacity:.85;padding:6px 0}
@@ -416,3 +416,5 @@
   .theme-toggle:hover{background:var(--btn-ghost-hover)}
   .theme-toggle .icon{font-size:1rem;line-height:1}
   .foot-theme{margin-top:22px;display:flex;justify-content:center}
+
+  .brand-mark{width:28px;height:28px;border-radius:7px}
